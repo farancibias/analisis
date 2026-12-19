@@ -1,6 +1,6 @@
 {
   "_comment": "Datos regionales de muestra para el tablero. Actualízalos con generator/fetch_data.py (trae valores reales desde APIs). Cada serie: unidad y pares [fecha, valor].",
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "series": [
     {
       "id": "cobre",
@@ -234,7 +234,7 @@
         ],
         [
           "2026-12",
-          1031.43
+          1013.42
         ]
       ]
     },
@@ -290,7 +290,7 @@
         ],
         [
           "2026-12",
-          5.78
+          5.67
         ]
       ]
     },
@@ -346,7 +346,7 @@
         ],
         [
           "2026-12",
-          19.87
+          20.06
         ]
       ]
     }
